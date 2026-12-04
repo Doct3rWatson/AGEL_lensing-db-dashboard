@@ -1876,7 +1876,7 @@
         // Load data
         async function loadData() {
             try {
-                const response = await fetch('./spec_conf_lens_db.csv');
+                const response = await fetch('../spec_conf_lens_db.csv');
                 const csvText = await response.text();
                 
                 Papa.parse(csvText, {

@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python / docs build
+__pycache__/
+docs/_build/
+.venv/
